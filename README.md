@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/logo-symbol.svg" alt="PARA 文件整理助手" width="88" height="88">
-  <h1>PARA 文件整理助手</h1>
-  <p><strong>各归其位 · 在 Windows 上用 AI 按用途整理文件，按线索找回资料</strong></p>
+  <img src="assets/logo-symbol.svg" alt="PARA文件整理助手" width="88" height="88">
+  <h1>PARA文件整理助手</h1>
+  <p><strong>在 Windows 上用 AI 按用途整理文件，按线索找回资料</strong></p>
   <p>AI 推荐目录，你确认去向。逐份复制并校验，默认保留原件。</p>
   <p>
     <a href="https://github.com/Nivy001/PARA_Organizer/releases"><img src="https://img.shields.io/github/v/release/Nivy001/PARA_Organizer?label=Release&amp;color=2476F2" alt="最新公开版"></a>
@@ -18,7 +18,7 @@
   </p>
 </div>
 
-> **版本说明**　公开下载的是 v0.14.1 演示版。下图展示 v0.18.0 开发候选版，使用虚构的示例资料。新版功能尚未随上方下载包发布。
+> **版本说明**　公开下载的是 v0.14.1 演示版。下图展示 v0.18.1 开发候选版，使用虚构的示例资料。新版功能尚未随上方下载包发布。
 
 <p align="center">
   <picture>
